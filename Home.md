@@ -1,7 +1,7 @@
 ### This program is a node.js based software used to add a game experience to the SMCE emulator. 
 ## Supported gamepads 
-* Xbox 360
-* Dualshock 4
+* Xbox 360 or newer.
+* Dualshock 2 or newer.
 
 ## Set up guide
 
