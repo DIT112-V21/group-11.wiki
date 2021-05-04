@@ -1,3 +1,6 @@
 FR:
-
+* The app should allow users to go from and to different games modes
+* The app should allow users to quit out of the application at any point in the game
+* The app should displayed an updated measure of how far the  user has driven
+* The app should display the resulting distance a user drives.
 NFR:
