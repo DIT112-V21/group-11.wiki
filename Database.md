@@ -2,6 +2,7 @@ FR:
 
 * The user shall be able to store the leaderboard and the results along with a related username.
 * The user shall be able to fetch the top results along with the related usernames.
+* The database shall be able to import the results from the time trial mode.
 
 
 NFR:
