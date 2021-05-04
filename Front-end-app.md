@@ -6,3 +6,4 @@ FR:
 
 NFR:
 * The app should be simplistic
+* The app should be easy to use for 80% of our user
