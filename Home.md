@@ -10,14 +10,6 @@ You will need to import the MQTT npm module in order to publish and subscribe to
 
 `npm i mqtt --save`
 
-We're also using NodeGui in our software, you need to install the NodeGui modules with the following command line commands 
+We're using Electron in our software, you need to install the electron modules with the following command line commands 
 
-`git clone https://github.com/nodegui/nodegui-starter`
-
-then,
-
-`cd nodegui-starter`
-
-`npm install`
-
-`npm start`
+`npm i -D electron@latest`
