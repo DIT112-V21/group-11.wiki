@@ -1,7 +1,8 @@
-FR
-   The system shall store previous time trial results.
-   The system shall display only the top results in descending order.
-   The system shall display the username of the driver that drove the time trial.
+FR:
+* The system shall store previous time trial results.
+* The system shall display only the top results in descending order.
+* The system shall display the username of the driver that drove the time trial.
+
 
 NFR
-   The system shall display the leaderboard in a way that is easy to read as well as be easy to understand.
+   * The system shall display the leaderboard in a way that is easy to read as well as be easy to understand.
