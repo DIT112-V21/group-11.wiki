@@ -5,4 +5,4 @@ FR
 
 NFR 
 
-* After the pressing the replay-button, the user should be able to drive again within 2 seconds. 
+* After pressing the replay-button, the user should be able to drive again within 2 seconds. 
