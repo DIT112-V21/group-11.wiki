@@ -21,3 +21,5 @@ In order to add the extra tracks, download the files found in the links below. T
 Racetrack "LostCity": https://drive.google.com/file/d/1lHe_47g0P4kTZjiYb3MuHVucRUDM6wJ2/view?usp=sharing
 
 Survival Map: https://drive.google.com/file/d/16InIp2OCpuk4sRfU2qkdTzfaBylfr9T5/view?usp=sharing
+
+Plank Race: https://drive.google.com/file/d/1eHmO1ZvyJ8qMFUZYMPBYEjsX4qQn7E58/view?usp=sharing
