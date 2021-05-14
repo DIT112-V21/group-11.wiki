@@ -13,3 +13,9 @@ You will need to import the MQTT npm module in order to publish and subscribe to
 We're using Electron in our software, you need to install the electron modules with the following command line commands 
 
 `npm i -D electron@latest`
+
+## Extra tracks
+
+In order to add the extra tracks, download the files found in the README. Then place the ".zip" in ./Godot/app_userdata/SMCE/mods. When the SMCE client is started, choose the desired track in the drop down menu. 
+
+
