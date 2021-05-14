@@ -16,6 +16,8 @@ We're using Electron in our software, you need to install the electron modules w
 
 ## Extra tracks
 
-In order to add the extra tracks, download the files found in the README. Then place the ".zip" in ./Godot/app_userdata/SMCE/mods. When the SMCE client is started, choose the desired track in the drop down menu. 
+In order to add the extra tracks, download the files found in the links below. Then place the ".zip" in ./Godot/app_userdata/SMCE/mods. When the SMCE client is started, choose the desired track in the drop down menu. 
+
+Racetrack "LostCity": https://drive.google.com/file/d/1lHe_47g0P4kTZjiYb3MuHVucRUDM6wJ2/view?usp=sharing
 
 
