@@ -8,4 +8,4 @@
 * [Front end app](https://github.com/DIT112-V21/group-11/wiki/Front-end-app)
 * [Leaderboard](https://github.com/DIT112-V21/group-11/wiki/Leaderboard)
 * [Time trial](https://github.com/DIT112-V21/group-11/wiki/Time-trial)
-* [Track-selection](https://github.com/DIT112-V21/group-11/wiki/Track-selection)
+* [Multiple gamemodes](https://github.com/DIT112-V21/group-11/wiki/Multiple-gamemodes)
