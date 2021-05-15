@@ -3,3 +3,5 @@ FR
 
 
 NFR
+
+* It shall be easy for the user to select a gamemode of their choosing.
