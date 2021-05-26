@@ -4,8 +4,9 @@
 
 **Milestones**
 
-* [Connect the controller to the emulator](https://github.com/DIT112-V21/group-11/wiki/Connect-controller-to-emulator.)
-* [Front end app](https://github.com/DIT112-V21/group-11/wiki/Front-end-app)
-* [Leaderboard](https://github.com/DIT112-V21/group-11/wiki/Leaderboard)
-* [Time trial](https://github.com/DIT112-V21/group-11/wiki/Time-trial)
-* [Multiple gamemodes](https://github.com/DIT112-V21/group-11/wiki/Multiple-gamemodes)
+* [Connect the controller to the emulator](https://github.com/DIT112-V21/group-11/milestone/1)
+* [Front end app](https://github.com/DIT112-V21/group-11/milestone/3)
+* [Leaderboard](https://github.com/DIT112-V21/group-11/milestone/5)
+* [Time trial](https://github.com/DIT112-V21/group-11/milestone/2)
+* [Race mode](https://github.com/DIT112-V21/group-11/milestone/4)
+* [Race mode](https://github.com/DIT112-V21/group-11/milestone/6)
