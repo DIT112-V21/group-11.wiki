@@ -9,4 +9,4 @@
 * [Leaderboard](https://github.com/DIT112-V21/group-11/milestone/5)
 * [Time trial](https://github.com/DIT112-V21/group-11/milestone/2)
 * [Race mode](https://github.com/DIT112-V21/group-11/milestone/4)
-* [Race mode](https://github.com/DIT112-V21/group-11/milestone/6)
+* [Survival mode](https://github.com/DIT112-V21/group-11/milestone/6)
