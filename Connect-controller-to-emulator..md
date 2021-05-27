@@ -1,3 +1,5 @@
+Allow the user to drive the car, including accelerate, deaccelerate, reverse and turn.
+
 FR
 * The system shall allow the car to accelerate by the press of a button.
 * The system shall allow the car to decelerate by the release of the accelerate button.
