@@ -1,3 +1,5 @@
+The user shall be presented with a leaderboard, covering the best times in each mode. The leaderboard should be updated accordingly if the users result is better than those already present.
+
 FR:
 * The system shall store previous time trial results.
 * The system shall display only the top results in descending order.
