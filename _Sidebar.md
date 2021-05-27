@@ -10,3 +10,4 @@
 * [Time trial](https://github.com/DIT112-V21/group-11/milestone/2)
 * [Race mode](https://github.com/DIT112-V21/group-11/milestone/4)
 * [Survival mode](https://github.com/DIT112-V21/group-11/milestone/6)
+* [Custom Maps](https://github.com/DIT112-V21/group-11/milestone/7)
