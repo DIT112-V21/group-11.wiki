@@ -1,3 +1,5 @@
+Create the game mode "time trial", so that Simon can compete with his friends. Simon should drive as far as possible during the set time and when the time runs out he will get the distance. Now his friends are to best him by getting a higher number.
+
 FR
 * The system shall allow the user to set the time for the trial.
 * The system shall allow the user to drive for the set time and get the distance driven back.
